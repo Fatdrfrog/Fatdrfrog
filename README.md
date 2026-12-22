@@ -1,6 +1,6 @@
 # Samat Kalshabekov
 
-I’m the co-founder and CTO of [airi.chat](https://www.airi.chat). We help businesses run marketing campaigns in chat and see which messages lead to sales.
+I’m the co-founder and CTO of [airi.chat](https://www.airi.chat). We make marketing in chats work.
 
 ## Side projects
 
